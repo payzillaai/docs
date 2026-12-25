@@ -9,9 +9,10 @@ Website: https://payzilla.ai · Developers: https://payzilla.ai/developers/ · T
 | Part | State | Note |
 |---|---|---|
 | x402 payments | Live | An agent asks a service for something, gets a price (HTTP 402), signs a payment from its own wallet and asks again. |
-| MCP tools and MCP payments | Live | `https://paywith.payzilla.ai/mcp`, with small limits. See [mcp.md](mcp.md). |
-| Marketplace | Live | So far only Payzilla's own listings. Payzilla does not vouch for listings; Verified means Payzilla added its own mark, not a check of the seller. |
+| MCP tools and MCP payments | Live | `https://paywith.payzilla.ai/mcp`, with limits. See [mcp.md](mcp.md). |
+| Marketplace | Live | Any seller can list a service; new listings are labelled Unverified. Payzilla does not vouch for listings; Verified means Payzilla added its own mark, not a check of the seller. |
 | Pay links | Live | A person pays a listed service from a web page with a compatible Solana wallet. See [pay-link.md](pay-link.md). |
+| Paid addresses | Live | Paste your API's address and get one that asks for payment first. No code. See [sell.md](sell.md#no-server-code-get-a-paid-address). |
 | Selling | Live | Sign in at start.payzilla.ai, set your wallet, get your API key. See [sell.md](sell.md). |
 | Cards | Mock only | The card rail uses a mock card provider. |
 | Agent protocols (UCP, ACP, AP2, A2A) | None live | Watching, nothing built. |
@@ -24,7 +25,7 @@ Tested by us on mainnet: our own AI assistant, using a local payer tool and Payz
 - Your agent or wallet signs with its own key. Payzilla never asks for a key or a seed phrase.
 - A Solana transaction cannot be undone.
 - Today the money goes from the buyer's wallet to the seller's wallet.
-- Limits are small to start. Nothing is charged yet.
+- There are limits on every payment. Nothing is charged yet.
 
 ## In this repo
 - [pay.md](pay.md): how to pay: a pay link, your AI assistant with the payer, or MCP and x402
