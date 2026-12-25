@@ -40,6 +40,14 @@ Then it also pays Unverified sellers at `https://paywith.payzilla.ai/x/<service 
 
 We tested this on 25 December 2026: the payer paid our own Unverified test service 0.01 USDC and returned its answer, finalized on Solana ([the transaction](https://solscan.io/tx/4VxtRYykY5kuL73AWApvdGmMpmfevJZD7daVZbwbKRTMzSgf62D8YKaiRU73u4oLbo6nMtE1xTAPQSA9igjEZk8V)). Our own test, not customer traffic.
 
+## Pay with MPP
+
+One address accepts MPP (Machine Payments Protocol) today: `https://paywith.payzilla.ai/canary-report`, Payzilla's own report, for 0.05 USDC on Solana mainnet. It accepts x402 too. Paid addresses, other listings and the payer do not support MPP.
+
+Your MPP client signs with its own wallet (method `solana`, intent `charge`). If the answer is `503`, send the same `Authorization` header again. Do not sign a new payment.
+
+We tested this on 25 December 2026 with `@solana/pay-kit` 0.15.1: one payment of 0.05 USDC, finalized on Solana ([the transaction](https://solscan.io/tx/4NicVW259r7GfsFrvhSja5hsHLje9nrTj9Sd3CofRyyGjvkYStCpnAUTLfaSZDkfVehnP1YvF8dUU2gnHd7n277W)). Our own test, not customer traffic. We have not tested other MPP clients on mainnet.
+
 ## What protects you, and what does not
 
 Only the small balance, the cap you set (at most 10 USDC), a limit of 10 payments an hour, and Payzilla's service limits (50 USDC per payment, 5,000 USDC a day for everyone). These are safety nets, not guarantees. An assistant can pay without asking each time and can be misled by listing text or a seller's answer. Put in only what you are ready to lose.

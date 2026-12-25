@@ -13,6 +13,7 @@ Website: https://payzilla.ai · Developers: https://payzilla.ai/developers/ · T
 | Marketplace | Live | Any seller can list a service; new listings are labelled Unverified. Payzilla does not vouch for listings; Verified means Payzilla added its own mark, not a check of the seller. |
 | Pay links | Live | A person pays a listed service from a web page with a compatible Solana wallet. See [pay-link.md](pay-link.md). |
 | Paid addresses | Live | Paste your API's address and get one that asks for payment first. No code. See [sell.md](sell.md#no-server-code-get-a-paid-address). |
+| MPP | Live on one address | `https://paywith.payzilla.ai/canary-report`, our own report, accepts MPP as well as x402. Everything else uses x402. See [pay.md](pay.md#pay-with-mpp). |
 | Selling | Live | Sign in at start.payzilla.ai, set your wallet, get your API key. See [sell.md](sell.md). |
 | Cards | Mock only | The card rail uses a mock card provider. |
 | Agent protocols (UCP, ACP, AP2, A2A) | None live | Watching, nothing built. |
